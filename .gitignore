@@ -1,0 +1,14 @@
+.venv/
+.venv-coreml/
+*.pyc
+__pycache__/
+.DS_Store
+
+# Model files
+translator-ai/models/
+translator-ai/onnx/
+translator-ai/whisper.cpp/models/*.bin
+
+# IDE
+.vscode/
+.idea/
